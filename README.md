@@ -37,6 +37,8 @@ PocketBase admin UI is at `/_/`, the API is at `/api/*`. Health check: `curl htt
 | `LITESTREAM_ACCESS_KEY_ID` | yes | S3 access key |
 | `LITESTREAM_SECRET_ACCESS_KEY` | yes | S3 secret key |
 | `LITESTREAM_ENDPOINT` | no | Custom S3 endpoint for R2, MinIO, etc. Leave empty for AWS S3. |
+| `SUPERUSER_EMAIL` | no | If set together with `SUPERUSER_PASSWORD`, a PocketBase superuser is upserted on every container start. |
+| `SUPERUSER_PASSWORD` | no | Password for the superuser above. Must be at least 8 characters. |
 
 ### Storage
 
