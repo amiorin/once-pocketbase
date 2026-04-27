@@ -1,0 +1,7 @@
+.git
+.github
+.gitignore
+.dockerignore
+plan.md
+README.md
+*.md
